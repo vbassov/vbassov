@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img">
+<style></style>
+<rect x="1" y="1" width="418" height="148" rx="12" fill="#111722" stroke="#2b3547" stroke-width="1.5"/>
+<text x="22" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#ece6d8" font-weight="600">sharp-search-go</text>
+<text x="22" y="72" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9aa4b2" >MCP server that gives AI agents web search.</text>
+<text x="22" y="93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#9aa4b2" >One binary, no API keys.</text>
+<circle cx="28" cy="122" r="5.5" fill="#00ADD8"/>
+<text x="42" y="127" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" fill="#9aa4b2" >Go · Rust</text>
+<text x="386" y="40" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#f0ad4e" >↗</text>
+</svg>
